@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  padding: 0 98px;
+  background-color: #152237;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.015em;
+}
+
+.header__logo img {
+  display: block;
+  width: 84px;
+  height: auto;
+}
+
+.header__nav a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.header__search {
+  display: flex;
+  align-items: center;
+  width: 477px;
+  height: 40px;
+  padding: 0 10px 0 17px;
+  border: 1px solid #fff;
+  border-radius: 6px;
+}
+
+.header__search input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font: inherit;
+  letter-spacing: inherit;
+}
+
+.header__search input::placeholder {
+  color: #fff;
+  opacity: 1;
+}
+
+.header__search button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.header__actions {
+  display: flex;
+  gap: 19px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 130px;
+  height: 40px;
+  border-radius: 6px;
+  color: #152237;
+  text-decoration: none;
+}
+
+.btn--light {
+  background-color: #fff;
+}
+
+.btn--green {
+  background: linear-gradient(90deg, #44dd8a, #15b7e2);
+}

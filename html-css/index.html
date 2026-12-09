@@ -22,22 +22,195 @@
   <link rel="stylesheet" href="css/style.css" />
   <body>
     <header class="header">
-      <img class="headlogo" src="./images/logo.png" alt="Klivio" />
-      <label for="recherche">Rechercher</label>
-      <input type="search" id="recherche" name="recherche" />
-      <nav>
-        <a class="hbutton" href=""></a>
+      <a href="#" class="header__logo">
+        <img src="images/logo.png" alt="Klivio - Accueil" />
+      </a>
+      <nav class="header__nav" aria-label="Navigation principale">
+        <a href="#formations">Les formations</a>
       </nav>
+      <form class="header__search" role="search">
+        <input
+          type="search"
+          placeholder="Rechercher"
+          aria-label="Rechercher une formation"
+        />
+        <button type="submit" aria-label="Lancer la recherche">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </form>
+      <div class="header__actions">
+        <a href="#" class="btn btn--light">Connexion</a>
+        <a href="#" class="btn btn--green">Inscription</a>
+      </div>
     </header>
     <main>
-      <section class="hero"></section>
-      <section class="formapop"></section>
-      <section class="formarec"></section>
-      <section class="aviscli"></section>
-      <section class="avantage"></section>
-      <section class="creezvos"></section>
-      <section class="apropos"></section>
-      <section class="contacter"></section>
+      <section class="hero">
+        <h1 class="hero__title">Klivio, l'allié de votre progression</h1>
+        <p class="hero__slogan">
+          Les meilleures formations sur le développement personnel
+        </p>
+        <a href="#formations" class="hero__btn">En savoir plus</a>
+      </section>
+      <section class="courses" id="formations">
+        <h2 class="courses__title">Les formations populaires</h2>
+        <div class="courses__list">
+          <article class="course-card">
+            <div class="course-card_media">
+              <img
+                src="images/img-course.png"
+                alt="Illustration de la formation Parler en public"
+              />
+              <p class="course-card__price">15.99 € <del>60 €</del></p>
+            </div>
+            <h3 class="course-card__title">Parler en public</h3>
+            <p class="course-card__author">
+              Sonia Lefèvre | Coach prise de parole
+            </p>
+            <p class="course-card__rating" aria-label="Note : 5 sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
+            <p class="course-card__text">
+              Gagnez en aisance et captez votre auditoire
+            </p>
+          </article>
+          <article class="course-card">
+            <div class="course-card_media">
+              <img
+                src="images/img-course.png"
+                alt="Illustration de la formation Gérer le stress"
+              />
+              <p class="course-card__price">15.99 € <del>60 €</del></p>
+            </div>
+            <h3 class="course-card__title">Gérer le stress</h3>
+            <p class="course-card__author">Lucie Garnier | Formatrice</p>
+            <p class="course-card__rating" aria-label="Note : 4 sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-regular fa-star" aria-hidden="true"></i>
+            </p>
+            <p class="course-card__text">
+              Apprenez à rester serein face aux défis
+            </p>
+          </article>
+          <article class="course-card">
+            <div class="course-card_media">
+              <img
+                src="images/img-course.png"
+                alt="Illustration de la formation Travailler en équipe"
+              />
+              <p class="course-card__price">15.99 € <del>60 €</del></p>
+            </div>
+            <h3 class="course-card__title">Travailler en équipe</h3>
+            <p class="course-card__author">David Moreau | Expert</p>
+            <p class="course-card__rating" aria-label="Note : 5 sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
+            <p class="course-card__text">
+              Collaborez efficacement, même à distance
+            </p>
+          </article>
+          <article class="course-card">
+            <div class="course-card_media">
+              <img
+                src="images/img-course.png"
+                alt="Illustration de la formation Gérer son temps"
+              />
+              <p class="course-card__price">15.99 € <del>60 €</del></p>
+            </div>
+            <h3 class="course-card__title">Gérer son temps</h3>
+            <p class="course-card__author">Claire Dumas | Coach organisation</p>
+            <p class="course-card__rating" aria-label="Note : 4 sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-regular fa-star" aria-hidden="true"></i>
+            </p>
+            <p class="course-card__text">
+              Optimisez vos journées et gagnez en efficacité
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="courses" id="formations-recentes">
+        <h2 class="courses__title">Les formations recente</h2>
+        <div class="courses__list">
+          <article class="course-card">
+            <div class="course-card__media">
+              <img
+                src="images/img-course.png"
+                alt="Illustration de la formation Mieux communiquer"
+              />
+              <p class="course-card__price">15,99 € <del>60 €</del></p>
+            </div>
+            <h3 class="course-card__title">Mieux communiquer</h3>
+            <p class="course-card__author">Julien Martel | Coach en comm.</p>
+            <p class="course-card__rating" aria-label="Note : 5 sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
+            <p class="course-card__text">
+              Améliorez vos échanges et votre impact relationnel
+            </p>
+          </article>
+          <article class="course-card">
+            <div class="course-card__media">
+              <img
+                src="images/img-course.png"
+                alt="Illustration de la formation Maîtriser ses émotions"
+              />
+              <p class="course-card__price">15,99 € <del>60 €</del></p>
+            </div>
+            <h3 class="course-card__title">Maîtriser ses émotions</h3>
+            <p class="course-card__author">Amel Benali | Psy. du travail</p>
+            <p class="course-card__rating" aria-label="Note : 5 sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
+            <p class="course-card__text">
+              Développez calme et intelligence émotionnelle
+            </p>
+          </article>
+          <article class="course-card">
+            <div class="course-card__media">
+              <img
+                src="images/img-course.png"
+                alt="Illustration de la formation Maîtriser ses émotions"
+              />
+              <p class="course-card__price">15,99 € <del>60 €</del></p>
+            </div>
+            <h3 class="course-card__title">Résoudre les problèmes</h3>
+            <p class="course-card__author">Thomas Rivière | Expert</p>
+            <p class="course-card__rating" aria-label="Note : 5 sur 5">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-regular fa-star" aria-hidden="true"></i>
+            </p>
+            <p class="course-card__text">
+              Analysez, décidez et trouvez des solutions durables
+            </p>
+          </article>
+        </div>
+        <a href="#" class="btn btn--dark">Voir plus de formations</a>
+      </section>
     </main>
     <footer></footer>
   </body>
