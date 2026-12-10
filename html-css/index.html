@@ -374,7 +374,92 @@
           <img src="images/logo.png" alt="Klivio" />
         </div>
       </section>
+      <section class="contact" id="contact">
+        <h2 class="contact__title">Nous contacter</h2>
+        <form class="contact__form">
+          <div class="contact__field">
+            <label for="name">Nom</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="contact__field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="contact__field contact__field--full">
+            <label for="message">Votre message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--green">Envoyer</button>
+        </form>
+      </section>
     </main>
-    <footer></footer>
+    <footer class="footer">
+      <div class="footer__top">
+        <a href="#" class="footer__logo">
+          <img src="images/logo.png" alt="Klivio - Accueil" />
+        </a>
+
+        <nav class="footer__column" aria-label="Mentions légales">
+          <h2 class="footer__heading">Mentions légales</h2>
+          <ul>
+            <li><a href="#">CGU</a></li>
+            <li><a href="#">CGV</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__column">
+          <h2 class="footer__heading">Coordonnées</h2>
+          <address>
+            <p>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i> 1
+              place république, 75003 Paris
+            </p>
+            <p>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+33102030405">01.02.03.04.05</a>
+            </p>
+            <p>
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+              <a href="mailto:contact@klivio.fr">contact@klivio.fr</a>
+            </p>
+          </address>
+        </div>
+        <div class="footer__actions">
+          <a href="#" class="btn btn--light">Connexion</a>
+          <a href="#" class="btn btn--green">Inscription</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© Klivio - 2025</p>
+        <div class="footer__socials">
+          <p>Suivez-nous</p>
+          <ul>
+            <li>
+              <a href="#" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="X"
+                ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram" aria-hidden="true"></i
+              ></a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fa-brands fa-linkedin" aria-hidden="true"></i
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
