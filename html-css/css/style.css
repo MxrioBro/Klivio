@@ -560,3 +560,68 @@ body {
   list-style: none;
   font-size: 1.25rem;
 }
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 360px;
+    padding: 2rem 1.5rem;
+  }
+
+  .hero__title {
+    font-size: 2rem;
+  }
+
+  .hero__slogan {
+    font-size: 1.125rem;
+  }
+
+  .hero__btn {
+    width: 130px;
+    height: 40px;
+  }
+  .courses {
+    padding: 2rem 45px;
+  }
+
+  .courses__title {
+    text-align: center;
+    font-size: 1.75rem;
+  }
+
+  .courses__list {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .course-card__title,
+  .course-card__author,
+  .course-card__rating,
+  .course-card__text {
+    padding: 0 1rem;
+  }
+  .reviews {
+    padding: 2rem 30px;
+  }
+
+  .reviews__title {
+    font-size: 2rem;
+  }
+
+  .reviews__list {
+    grid-template-columns: 1fr;
+  }
+
+  .review__avatar {
+    margin: 0 auto;
+  }
+
+  .review__name,
+  .review__rating {
+    text-align: center;
+  }
+
+  .review__text {
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+}
