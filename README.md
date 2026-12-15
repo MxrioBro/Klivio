@@ -11,8 +11,8 @@ Projet d'intégration web **KLIVIO**, réalisé en deux parties à partir de la 
 
 | PAGE | LIEN |
 |------|------|
-| HTML / CSS | https://mxriobro.github.io/Klivio/html-css/ |
-| TailwindCSS | https://mxriobro.github.io/Klivio/tailwind/ |
+| HTML / CSS | [HTML](https://mxriobro.github.io/Klivio/html-css/) |
+| TailwindCSS | [Tailwind](https://mxriobro.github.io/Klivio/tailwind/) |
 
 ## Structure du projet
 
