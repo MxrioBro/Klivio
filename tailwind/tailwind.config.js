@@ -1,18 +1,17 @@
-/** @type {import('tailwindcss').Config} */
 module.exports = {
-  darkMode: 'class',
   content: ["./index.html"],
   theme: {
     extend: {
-      fontFamily: {
-        sans: ['Montserrat', 'sans-serif'],
-      },
       colors: {
-        brand: {
-          dark: '#0f172a',
-          accent: '#10b981',
-          accentHover: '#059669',
-        },
+        ink: "#0a0a0a",
+        paper: "#fafafa",
+        mute: "#a3a3a3",
+        line: "#262626",
+        panel: "#141414",
+      },
+      fontFamily: {
+        sans: ["Montserrat", "sans-serif"],
+        glitch: ['"Rubik Glitch"', "system-ui", "sans-serif"],
       },
     },
   },
